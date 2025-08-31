@@ -1,12 +1,17 @@
 <h1 align="center">Hi 👋, I'm Rajat-Dub3y</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<h3 align="center">A passionate frontendComputer Science undergraduate at Haldia Institute of Technology. Experienced in building and deploying websites as well as implementing ML models using TensorFlow and Scikit-learn.Actively seeking a Software Development internship to apply technical expertise. developer from India</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rajat-dub3y&label=Profile%20views&color=0e75b6&style=flat" alt="rajat-dub3y" /> </p>
 
-- 🔭 I’m currently working on **Train**
+- 🔭 I’m currently working on [Train Timing with ml](https://github.com/Rajat-Dub3y/TrainTiming)
+
+- 📫 How to reach me **rajat.dub3y@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
+<a href="https://linkedin.com/in/https://www.linkedin.com/in/rajat-dubey-1260052b4/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/rajat-dubey-1260052b4/" height="30" width="40" /></a>
+<a href="https://kaggle.com/https://www.kaggle.com/rajatdub3y" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="https://www.kaggle.com/rajatdub3y" height="30" width="40" /></a>
+<a href="https://www.leetcode.com/https://leetcode.com/rajat-dub3y/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/rajat-dub3y/" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
