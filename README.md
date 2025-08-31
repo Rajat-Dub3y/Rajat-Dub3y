@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Rajat-Dub3y</h1>
-<h3 align="center">A passionate frontendComputer Science undergraduate at Haldia Institute of Technology. Experienced in building and deploying websites as well as implementing ML models using TensorFlow and Scikit-learn.Actively seeking a Software Development internship to apply technical expertise. developer from India</h3>
+<h3 align="center">Computer Science undergraduate at Haldia Institute of Technology. Experienced in building and deploying websites as well as implementing ML models using TensorFlow and Scikit-learn.Actively seeking a Software Development internship to apply technical expertise. developer from India</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rajat-dub3y&label=Profile%20views&color=0e75b6&style=flat" alt="rajat-dub3y" /> </p>
 
