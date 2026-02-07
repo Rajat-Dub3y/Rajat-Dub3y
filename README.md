@@ -3,8 +3,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rajat-dub3y&label=Profile%20views&color=0e75b6&style=flat" alt="rajat-dub3y" /> </p>
 
-- 🔭 I’m currently working on [Train Timing with ml](https://github.com/Rajat-Dub3y/TrainTiming)
-
 - 📫 How to reach me **rajat.dub3y@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
